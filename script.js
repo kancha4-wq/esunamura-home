@@ -2,12 +2,14 @@ const works = [
   {
     title: { ja: "里帰り / Satogaeri", en: "Satogaeri / 里帰り" },
     slug: "satogaeri",
+    promotedStore: "DLsite",
     image: "images/01_里帰り.jpg",
     thumbnail: "images/optimized/01_里帰り-thumb.jpg",
     imageWidth: 1750,
     imageHeight: 1225,
     links: {
       FANZA: "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_741847/",
+      DLsite: "https://dlaf.jp/aix/dlaf/=/t/s/link/work/aid/esunamura/id/RJ01783488.html",
       Aniborn: "https://aniborn.com/ja/s/361fdc2f-feb2-4de2-b4a6-e6f94807f074"
     }
   },
@@ -674,7 +676,7 @@ const r15WorkSlugs = new Set([
   "fanart-select-r15"
 ]);
 
-const pickupSlugs = ["erobokishin-4649", "blonde-shrine-maiden", "setouchi-omorashi-journey"];
+const pickupSlugs = ["satogaeri", "erobokishin-4649", "blonde-shrine-maiden", "setouchi-omorashi-journey"];
 
 const detailPageBySlug = {
   "kurokami-kanojo-4": "kurokami-kanojo-4",
@@ -704,6 +706,7 @@ const detailPageBySlug = {
 };
 
 const newReleaseLabels = {
+  "satogaeri": "DLsite NEW / 2026.12",
   "kurokami-kanojo-1-2": "NEW / 2026.11",
   "kurokami-kanojo-3": "NEW / 2026.11",
   "kurokami-kanojo-2": "NEW / 2026.10",
@@ -716,7 +719,7 @@ const newReleaseLabels = {
   "kyoto-prompt-pack": "NEW / 2026.05"
 };
 
-const worksGridPrioritySlugs = ["kurokami-kanojo-1-2", "kurokami-kanojo-4", "kurokami-kanojo-3", "kurokami-kanojo-2", "pink-haired-idol-encore", "kurokami-kanojo", "hikagami-school-route", "summer-schoolday", "fanart-select-r15", "fanart-select", "blonde-shrine-maiden-isekai"];
+const worksGridPrioritySlugs = ["satogaeri", "kurokami-kanojo-1-2", "kurokami-kanojo-4", "kurokami-kanojo-3", "kurokami-kanojo-2", "pink-haired-idol-encore", "kurokami-kanojo", "hikagami-school-route", "summer-schoolday", "fanart-select-r15", "fanart-select", "blonde-shrine-maiden-isekai"];
 
 function ratingBadgeFor(work) {
   if (allAgesWorkSlugs.has(work.slug)) return null;
@@ -913,7 +916,7 @@ function analyticsKey(label) {
   return label.toLowerCase().replace(/\s+/g, "-");
 }
 
-function createLink(label, url, workSlug) {
+function createLink(label, url, workSlug, area = "works") {
   const link = document.createElement("a");
 
   link.className = "link-button";
@@ -923,7 +926,7 @@ function createLink(label, url, workSlug) {
     ? "noopener noreferrer sponsored"
     : "noopener noreferrer";
   link.dataset.analyticsLink = analyticsKey(label);
-  link.dataset.analyticsArea = "works";
+  link.dataset.analyticsArea = area;
   link.dataset.analyticsWork = workSlug;
   link.textContent = label;
   return link;
@@ -1015,7 +1018,13 @@ function renderPickups() {
       link.dataset.analyticsWork = work.slug;
       link.dataset.analyticsWorkTitle = workTitle(work);
 
-      copy.append(title, text, link);
+      const links = document.createElement("div");
+      links.className = "work-links";
+      links.append(link);
+      if (work.promotedStore) {
+        links.append(createLink(work.promotedStore, work.links[work.promotedStore], work.slug, "pickup-card"));
+      }
+      copy.append(title, text, links);
       card.append(imageFrame, copy);
       const releaseBadge = createNewReleaseBadge(work);
       if (releaseBadge) card.append(releaseBadge);
@@ -1081,6 +1090,9 @@ function renderWorks() {
     detailLink.dataset.analyticsWork = work.slug;
     detailLink.dataset.analyticsWorkTitle = workTitle(work);
     links.append(detailLink);
+    if (work.promotedStore) {
+      links.append(createLink(work.promotedStore, work.links[work.promotedStore], work.slug, "work-card"));
+    }
 
     copy.append(title, note, links);
     card.append(imageFrame, copy);

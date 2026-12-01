@@ -886,6 +886,7 @@ const salesByWorkId = {
   },
   satogaeri: {
     FANZA: "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_741847/",
+    DLsite: "https://dlaf.jp/aix/dlaf/=/t/s/link/work/aid/esunamura/id/RJ01783488.html",
     Aniborn: "https://aniborn.com/ja/s/361fdc2f-feb2-4de2-b4a6-e6f94807f074"
   },
   gokujiri: {
