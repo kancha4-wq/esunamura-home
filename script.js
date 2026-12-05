@@ -319,7 +319,6 @@ const ageGateStorageKey = "esunamuraAgeGateAccepted";
 const ageGateLeaveUrl = "https://www.google.com/";
 
 const worksGrid = document.querySelector("#worksGrid");
-const pickupGrid = document.querySelector("#pickupGrid");
 const languageButtons = document.querySelectorAll(".lang-button");
 const translatableNodes = document.querySelectorAll("[data-ja]");
 const pathPrefix = document.body.dataset.pathPrefix || "";
@@ -676,7 +675,6 @@ const r15WorkSlugs = new Set([
   "fanart-select-r15"
 ]);
 
-const pickupSlugs = ["satogaeri", "erobokishin-4649", "blonde-shrine-maiden", "setouchi-omorashi-journey"];
 
 const detailPageBySlug = {
   "kurokami-kanojo-4": "kurokami-kanojo-4",
@@ -799,9 +797,9 @@ function salesFormatBadgesFor(work) {
     .map((store) => `${store}${labelJoin}${formats[store]}`);
 }
 
-function createArchiveBadges(work, compact = false) {
+function createArchiveBadges(work) {
   const badges = document.createElement("div");
-  badges.className = compact ? "archive-badges compact" : "archive-badges";
+  badges.className = "archive-badges";
   archiveBadgesFor(work).forEach((item) => {
     const badge = document.createElement("span");
     badge.className = `archive-badge ${item.type}`;
@@ -916,7 +914,7 @@ function analyticsKey(label) {
   return label.toLowerCase().replace(/\s+/g, "-");
 }
 
-function createLink(label, url, workSlug, area = "works") {
+function createLink(label, url, workSlug, area) {
   const link = document.createElement("a");
 
   link.className = "link-button";
@@ -967,69 +965,6 @@ function salesNoteText(work) {
   }
 
   return parts.join("\n");
-}
-
-function renderPickups() {
-  if (!pickupGrid) return;
-  pickupGrid.textContent = "";
-
-  pickupSlugs
-    .map((slug) => works.find((work) => work.slug === slug))
-    .filter(Boolean)
-    .forEach((work) => {
-      const card = document.createElement("article");
-      card.className = "pickup-card";
-
-      const imageFrame = document.createElement("a");
-      imageFrame.className = "card-image-frame";
-      imageFrame.href = detailHref(work);
-      imageFrame.dataset.analyticsEvent = "work_detail_click";
-      imageFrame.dataset.analyticsArea = "pickup-card";
-      imageFrame.dataset.analyticsWork = work.slug;
-      imageFrame.dataset.analyticsWorkTitle = workTitle(work);
-      imageFrame.setAttribute("aria-label", `${workTitle(work)} ${detailButtonText(true)}`);
-
-      const image = document.createElement("img");
-      image.src = localAssetPath(work.thumbnail || work.image);
-      image.alt = work.title.ja;
-      image.width = work.imageWidth;
-      image.height = work.imageHeight;
-      image.loading = "lazy";
-      image.decoding = "async";
-      keepImageFrameStable(image, imageFrame);
-      imageFrame.append(image, createArchiveBadges(work, true));
-      const ratingOverlay = createRatingOverlayBadge(work);
-      if (ratingOverlay) imageFrame.append(ratingOverlay);
-
-      const copy = document.createElement("div");
-
-      const title = document.createElement("h3");
-      title.textContent = workTitle(work);
-
-      const text = document.createElement("p");
-      text.textContent = workDescription(work);
-
-      const link = document.createElement("a");
-      link.className = "link-button primary";
-      link.href = detailHref(work);
-      link.textContent = detailButtonText(true);
-      link.dataset.analyticsEvent = "work_detail_click";
-      link.dataset.analyticsArea = "pickup-card";
-      link.dataset.analyticsWork = work.slug;
-      link.dataset.analyticsWorkTitle = workTitle(work);
-
-      const links = document.createElement("div");
-      links.className = "work-links";
-      links.append(link);
-      if (work.promotedStore) {
-        links.append(createLink(work.promotedStore, work.links[work.promotedStore], work.slug, "pickup-card"));
-      }
-      copy.append(title, text, links);
-      card.append(imageFrame, copy);
-      const releaseBadge = createNewReleaseBadge(work);
-      if (releaseBadge) card.append(releaseBadge);
-      pickupGrid.append(card);
-    });
 }
 
 function renderWorks() {
@@ -1120,7 +1055,6 @@ function setLanguage(language) {
   });
 
   renderWorks();
-  renderPickups();
 }
 
 languageButtons.forEach((button) => {
