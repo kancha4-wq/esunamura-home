@@ -4,11 +4,11 @@
     "items":  [
                   {
                       "platform":  "chichipui",
-                      "published_at":  "2026-12-07T13:00:00+09:00",
-                      "age_rating":  "R15",
+                      "published_at":  "2026-12-07T16:00:00+09:00",
+                      "age_rating":  "全年齢",
                       "membership_only":  false,
                       "destination_url":  "https://www.chichi-pui.com/users/esuna/",
-                      "web_image_relative_path":  "images/homepage-feed-chichipui-2efa7682d11baa48cfd4.webp"
+                      "web_image_relative_path":  "images/homepage-feed-chichipui-ff9b66ff363c18ad9ce7.webp"
                   },
                   {
                       "platform":  "patreon",
