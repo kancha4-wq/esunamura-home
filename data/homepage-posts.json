@@ -3,6 +3,14 @@
     "timezone":  "Asia/Tokyo",
     "items":  [
                   {
+                      "platform":  "chichipui",
+                      "published_at":  "2026-12-14T19:30:00+09:00",
+                      "age_rating":  "R15",
+                      "membership_only":  false,
+                      "destination_url":  "https://www.chichi-pui.com/users/esuna/",
+                      "web_image_relative_path":  "images/homepage-feed-chichipui-7a8be3fb530c1a83913a.webp"
+                  },
+                  {
                       "platform":  "painter",
                       "published_at":  "2026-12-14T19:00:00+09:00",
                       "age_rating":  "R18",
@@ -17,14 +25,6 @@
                       "membership_only":  true,
                       "destination_url":  "https://www.patreon.com/esunamura/posts/178126002",
                       "web_image_relative_path":  "images/homepage-feed-patreon-5e5c13e8f86e362023fa.webp"
-                  },
-                  {
-                      "platform":  "chichipui",
-                      "published_at":  "2026-12-14T18:00:00+09:00",
-                      "age_rating":  "R15",
-                      "membership_only":  false,
-                      "destination_url":  "https://www.chichi-pui.com/users/esuna/",
-                      "web_image_relative_path":  "images/homepage-feed-chichipui-51479e3a80c8df015a5b.webp"
                   },
                   {
                       "platform":  "x",
