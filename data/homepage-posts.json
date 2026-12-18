@@ -4,11 +4,11 @@
     "items":  [
                   {
                       "platform":  "patreon",
-                      "published_at":  "2026-12-18T10:00:00+09:00",
-                      "age_rating":  "全年齢",
-                      "membership_only":  false,
-                      "destination_url":  "https://www.patreon.com/esunamura/posts/178543675",
-                      "web_image_relative_path":  "images/homepage-feed-patreon-c5e8161ab69a77f34e0c.webp"
+                      "published_at":  "2026-12-18T12:00:00+09:00",
+                      "age_rating":  "R18",
+                      "membership_only":  true,
+                      "destination_url":  "https://www.patreon.com/esunamura/posts/178543806",
+                      "web_image_relative_path":  "images/homepage-feed-patreon-f7af6e82a6ee69b27636.webp"
                   },
                   {
                       "platform":  "chichipui",
