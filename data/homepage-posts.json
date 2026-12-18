@@ -4,11 +4,11 @@
     "items":  [
                   {
                       "platform":  "chichipui",
-                      "published_at":  "2026-12-18T19:30:00+09:00",
-                      "age_rating":  "R15",
+                      "published_at":  "2026-12-18T21:00:00+09:00",
+                      "age_rating":  "R18",
                       "membership_only":  false,
                       "destination_url":  "https://www.chichi-pui.com/users/esuna/",
-                      "web_image_relative_path":  "images/homepage-feed-chichipui-e4ec902d1038eb9e6b0a.webp"
+                      "web_image_relative_path":  "images/homepage-feed-chichipui-793fbff0fe456adf9ab2.webp"
                   },
                   {
                       "platform":  "painter",
