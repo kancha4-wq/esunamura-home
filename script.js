@@ -1,5 +1,15 @@
 const works = [
   {
+    title: {"ja": "黒髪彼女を独り占め5　夕凪の桟橋で", "en": "My Black-Haired Girlfriend, All to Myself 5 — On the Pier at Dusk", "zh": "独占黑发女友5　晚风停歇的码头", "ko": "흑발 여자친구를 독차지 5　저녁 바람이 잦아든 부두에서"},
+    slug: "kurokami-kanojo-5",
+    promotedStore: "DLsite",
+    image: "assets/images/kurokami-kanojo-5/cover.webp",
+    thumbnail: "assets/images/kurokami-kanojo-5/cover.webp",
+    imageWidth: 560,
+    imageHeight: 420,
+    links: {"DLsite": "https://dlaf.jp/aix/dlaf/=/t/s/link/work/aid/esunamura/id/RJ01804979.html", "FANZA": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_875377/"}
+  },
+  {
     title: { ja: "里帰り / Satogaeri", en: "Satogaeri / 里帰り" },
     slug: "satogaeri",
     promotedStore: "DLsite",
@@ -332,6 +342,7 @@ const promptcomTabs = document.querySelectorAll("[data-promptcom-tab]");
 const promptcomPanels = document.querySelectorAll("[data-promptcom-panel]");
 
 const workDescriptions = {
+  "kurokami-kanojo-5": {"ja": "海の見えるテラスから、花咲く小道、砂浜、夕暮れの桟橋へ。黒髪の彼女と過ごす夏の海辺の一日を描いた、全338枚の4K AI生成CG集です。 DLsiteで販売中。FANZA予告公開中。", "en": "From a seaside terrace to a flower-lined path, a sandy beach and a pier at dusk, 338 AI-generated 4K illustrations follow a summer day with your black-haired girlfriend. Available on DLsite. Coming soon on FANZA.", "zh": "从海景露台经过鲜花小径和沙滩，来到黄昏的码头。全338张4K AI生成插画描绘了与黑发女友共度的夏日海边时光。 DLsite现已发售。FANZA预告已公开。", "ko": "바다가 보이는 테라스에서 꽃길과 모래사장을 지나 해 질 녘 부두까지. 흑발 여자친구와 함께하는 여름 바닷가의 하루를 담은 338장의 4K AI 생성 CG집입니다. DLsite 판매 중. FANZA 예고 공개 중."},
   "kurokami-kanojo-1-2": { ja: "桜の小道や紫陽花の庭を巡り、黒髪ショートの彼女と京都で過ごす四季を描いた、全400枚の4K AI生成CG集です。FANZA・DLsiteで販売中。", en: "Explore Kyoto through the seasons with a short-haired, black-haired girlfriend, from cherry blossom lanes to hydrangea gardens, in 400 AI-generated 4K illustrations. Available on FANZA and DLsite.", zh: "从樱花小径到绣球花庭院，描绘与黑色短发女友在京都度过的四季。全400张4K AI生成CG。FANZA及DLsite发售中。", ko: "벚꽃이 핀 오솔길부터 수국 정원까지, 짧은 흑발의 여자친구와 교토에서 보내는 사계절을 담은 400장의 4K AI 생성 CG집입니다. FANZA와 DLsite에서 판매 중." },
   "kurokami-kanojo-4": { ja: "京都の小道から、木漏れ日が揺れるプール、ふたりで過ごす夜へ。黒髪の彼女の表情を全319枚の4K AI生成CGで描きます。DLsiteで販売中。FANZA予告公開中。", en: "From Kyoto’s quiet lanes to a sun-dappled pool and a night together, this collection follows her changing expressions across 319 AI-generated 4K illustrations. Available on DLsite. Coming soon on FANZA.", zh: "从京都小径到树影摇曳的泳池，再到两人共度的夜晚。全319张4K AI生成CG，描绘黑发女主随景色变化的神情。DLsite发售中。FANZA预告已公开。", ko: "교토의 골목길에서 햇살이 비치는 수영장을 지나 둘만의 밤으로. 풍경에 따라 달라지는 흑발 그녀의 표정을 319장의 4K AI 생성 CG에 담았습니다. DLsite 판매 중. FANZA 예고 공개 중." },
   "kurokami-kanojo-3": {
@@ -717,7 +728,7 @@ const newReleaseLabels = {
   "kyoto-prompt-pack": "NEW / 2026.05"
 };
 
-const worksGridPrioritySlugs = ["satogaeri", "kurokami-kanojo-1-2", "kurokami-kanojo-4", "kurokami-kanojo-3", "kurokami-kanojo-2", "pink-haired-idol-encore", "kurokami-kanojo", "hikagami-school-route", "summer-schoolday", "fanart-select-r15", "fanart-select", "blonde-shrine-maiden-isekai"];
+const worksGridPrioritySlugs = ["kurokami-kanojo-5", "satogaeri", "kurokami-kanojo-1-2", "kurokami-kanojo-4", "kurokami-kanojo-3", "kurokami-kanojo-2", "pink-haired-idol-encore", "kurokami-kanojo", "hikagami-school-route", "summer-schoolday", "fanart-select-r15", "fanart-select", "blonde-shrine-maiden-isekai"];
 
 function ratingBadgeFor(work) {
   if (allAgesWorkSlugs.has(work.slug)) return null;

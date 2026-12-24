@@ -570,6 +570,29 @@ A school day during summer break. The quiet school echoes only with cicadas and 
     related: ["kurokami-kanojo-4", "kurokami-kanojo-3", "kurokami-kanojo-2"]
   },
   {
+    id: "kurokami-kanojo-5",
+    folder: "kurokami-kanojo-5",
+    title: {"ja": "黒髪彼女を独り占め5　夕凪の桟橋で", "en": "My Black-Haired Girlfriend, All to Myself 5 — On the Pier at Dusk", "zh": "独占黑发女友5　晚风停歇的码头", "ko": "흑발 여자친구를 독차지 5　저녁 바람이 잦아든 부두에서"},
+    series: "彼女とふたりきり",
+    cover: "assets/images/kurokami-kanojo-5/cover.webp",
+    samples: [
+      "assets/images/kurokami-kanojo-5/sample01.webp",
+      "assets/images/kurokami-kanojo-5/sample02.webp",
+      "assets/images/kurokami-kanojo-5/sample03.webp",
+      "assets/images/kurokami-kanojo-5/sample04.webp"
+    ],
+    count: "338枚",
+    format: "AI生成CG / JPEG / 4096×4096px（4K）",
+    focus: "夏 / 海辺 / 黒髪",
+    summary: "海の見えるテラスから、花咲く小道、砂浜、夕暮れの桟橋へ。黒髪の彼女と過ごす夏の海辺の一日を描いた、全338枚の4K AI生成CG集です。 DLsiteで販売中。FANZA予告公開中。",
+    description: {"ja": "海の見えるテラスから、花咲く小道、砂浜、夕暮れの桟橋へ。黒髪の彼女と過ごす夏の海辺の一日を描いた、全338枚の4K AI生成CG集です。", "en": "From a seaside terrace to a flower-lined path, a sandy beach and a pier at dusk, 338 AI-generated 4K illustrations follow a summer day with your black-haired girlfriend.", "zh": "从海景露台经过鲜花小径和沙滩，来到黄昏的码头。全338张4K AI生成插画描绘了与黑发女友共度的夏日海边时光。", "ko": "바다가 보이는 테라스에서 꽃길과 모래사장을 지나 해 질 녘 부두까지. 흑발 여자친구와 함께하는 여름 바닷가의 하루를 담은 338장의 4K AI 생성 CG집입니다."},
+    phases: ["海の見えるテラス", "花咲く小道", "砂浜", "夕暮れの桟橋"],
+    tags: ["夏", "海辺", "黒髪"],
+    previewStores: ["FANZA"],
+    salesLinks: saleLinkTemplate,
+    related: ["kurokami-kanojo-4", "kurokami-kanojo-3", "kurokami-kanojo-2"]
+  },
+  {
     id: "kurokami-kanojo-4",
     folder: "kurokami-kanojo-4",
     title: { ja: "黒髪少女を独り占め４ 京の景色、ふたりの余韻", en: "My Black-Haired Girlfriend, All to Myself 4 — Kyoto and the Echoes of Our Day", zh: "独占黑发少女 4 ～京都风景，两人的余韵～", ko: "흑발 소녀를 독차지 4 ～교토의 풍경, 두 사람의 여운～" },
@@ -823,6 +846,7 @@ const salesByWorkId = {
     FANZA: "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_853156/",
     DLsite: "https://dlaf.jp/aix/dlaf/=/t/s/link/work/aid/esunamura/id/RJ01771073.html"
   },
+  "kurokami-kanojo-5": {"DLsite": "https://dlaf.jp/aix/dlaf/=/t/s/link/work/aid/esunamura/id/RJ01804979.html", "FANZA": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_875377/"},
   "kurokami-kanojo-4": {
     FANZA: "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_855285/",
     DLsite: "https://dlaf.jp/aix/dlaf/=/t/s/link/work/aid/esunamura/id/RJ01773947.html"
