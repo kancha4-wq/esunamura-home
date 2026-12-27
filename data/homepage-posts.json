@@ -3,6 +3,22 @@
     "timezone":  "Asia/Tokyo",
     "items":  [
                   {
+                      "platform":  "chichipui",
+                      "published_at":  "2026-12-27T10:00:00+09:00",
+                      "age_rating":  "全年齢",
+                      "membership_only":  false,
+                      "destination_url":  "https://www.chichi-pui.com/users/esuna/",
+                      "web_image_relative_path":  "images/homepage-feed-chichipui-539abfe348a3093499bf.webp"
+                  },
+                  {
+                      "platform":  "promptcom",
+                      "published_at":  "2026-12-27T10:00:00+09:00",
+                      "age_rating":  "全年齢",
+                      "membership_only":  false,
+                      "destination_url":  "https://aniborn.com/ja/6954d7c84740e/",
+                      "web_image_relative_path":  "images/homepage-feed-promptcom-6099b62b841b66adc49f.webp"
+                  },
+                  {
                       "platform":  "x",
                       "published_at":  "2026-12-27T07:30:00+09:00",
                       "age_rating":  "全年齢",
@@ -25,22 +41,6 @@
                       "membership_only":  true,
                       "destination_url":  "https://www.patreon.com/esunamura/posts/179349038",
                       "web_image_relative_path":  "images/homepage-feed-patreon-2646f49a1ab8452ce325.webp"
-                  },
-                  {
-                      "platform":  "chichipui",
-                      "published_at":  "2026-12-23T21:00:00+09:00",
-                      "age_rating":  "R18",
-                      "membership_only":  false,
-                      "destination_url":  "https://www.chichi-pui.com/users/esuna/",
-                      "web_image_relative_path":  "images/homepage-feed-chichipui-b44656dca7c5134df35f.webp"
-                  },
-                  {
-                      "platform":  "promptcom",
-                      "published_at":  "2026-12-17T10:00:00+09:00",
-                      "age_rating":  "全年齢",
-                      "membership_only":  false,
-                      "destination_url":  "https://aniborn.com/ja/6954d7c84740e/",
-                      "web_image_relative_path":  "images/homepage-feed-promptcom-19da84561ec74447ce17.webp"
                   },
                   {
                       "platform":  "pixiv",
