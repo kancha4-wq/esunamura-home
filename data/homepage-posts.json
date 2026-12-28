@@ -4,11 +4,11 @@
     "items":  [
                   {
                       "platform":  "patreon",
-                      "published_at":  "2026-12-28T18:00:00+09:00",
+                      "published_at":  "2026-12-28T20:00:00+09:00",
                       "age_rating":  "R18",
-                      "membership_only":  true,
-                      "destination_url":  "https://www.patreon.com/esunamura/posts/179528555",
-                      "web_image_relative_path":  "images/homepage-feed-patreon-c50c7a1e1d5fbfb4d64f.webp"
+                      "membership_only":  false,
+                      "destination_url":  "https://www.patreon.com/esunamura/posts/179528607",
+                      "web_image_relative_path":  "images/homepage-feed-patreon-03bfad7d8cc3773b17c4.webp"
                   },
                   {
                       "platform":  "x",
