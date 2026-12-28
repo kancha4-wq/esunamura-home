@@ -3,6 +3,14 @@
     "timezone":  "Asia/Tokyo",
     "items":  [
                   {
+                      "platform":  "patreon",
+                      "published_at":  "2026-12-28T12:00:00+09:00",
+                      "age_rating":  "R18",
+                      "membership_only":  true,
+                      "destination_url":  "https://www.patreon.com/esunamura/posts/179528440",
+                      "web_image_relative_path":  "images/homepage-feed-patreon-6222584f7066f4a88d00.webp"
+                  },
+                  {
                       "platform":  "promptcom",
                       "published_at":  "2026-12-28T10:00:00+09:00",
                       "age_rating":  "全年齢",
@@ -17,14 +25,6 @@
                       "membership_only":  false,
                       "destination_url":  "https://x.com/esuna_4649",
                       "web_image_relative_path":  "images/homepage-feed-x-8a97b8924dd7d8dd711c.webp"
-                  },
-                  {
-                      "platform":  "patreon",
-                      "published_at":  "2026-12-28T06:00:00+09:00",
-                      "age_rating":  "全年齢",
-                      "membership_only":  true,
-                      "destination_url":  "https://www.patreon.com/esunamura/posts/179528310",
-                      "web_image_relative_path":  "images/homepage-feed-patreon-2ebae463b6d1a6795f7a.webp"
                   },
                   {
                       "platform":  "chichipui",
