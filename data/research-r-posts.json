@@ -3,6 +3,16 @@
     "timezone":  "Asia/Tokyo",
     "items":  [
                   {
+                      "id":  "x-7663a9f8c0c2497c8fe1",
+                      "platform":  "x",
+                      "published_at":  "2026-12-30T07:30:00+09:00",
+                      "age_rating":  "全年齢",
+                      "membership_only":  false,
+                      "destination_url":  "https://x.com/esuna_4649",
+                      "web_image_relative_path":  "images/homepage-feed-x-7663a9f8c0c2497c8fe1.webp",
+                      "prompt_info":  "(1girl, solo), norn_lr, (small round-oval face:1.1), (full rounded cheeks:1.05), small chin, (large slightly wide-set green eyes:1.15), thick upper eyelashes, light brown hair, (low ponytail:1.15), chin-length sidelocks, blunt bangs, (single ahoge:1.15), (masterpiece, best quality:1.2), (highly detailed skin texture, delicate skin folds, subsurface scattering, realistic shadows:1.2), (dry skin, matte skin texture:1.2), slight smile, (from above:1.25), high angle, facing viewer, (looking up:1.15), looking at viewer, standing, (full body:1.15), foreshortening, head closer to camera, feet farther away, entire head visible, both feet in frame, centered composition, relaxed pose, A place where girls gather, fluffy cream V-neck cardigan with large brown buttons over a black turtleneck, dark brown pleated skirt, white tights, glossy black Mary Jane shoes\nNegative prompt: black hair, dark brown hair, red hair, blue hair, purple hair, pink hair, white hair, high ponytail, side ponytail, twintails, twin braids, hair down, blue eyes, red eyes, hair bow, hair ribbon, headband, hat, cap, hood, bonnet, helmet, crown, maid headdress, frilled headpiece, Lowest quality, low quality, standard quality, unnatural body structure, unnatural hands, extra/missing/fused/deformed fingers, JPEG artifacts, signature, watermark, text, multiple angles, low resolution, unnatural proportions, hands pressed together, fingers interlaced, multiple people, multiple girls, holding drinks/cups/bottles/cans, cup, bottle, glass, soda can, beverage, strong sunlight, sharp shadows, high contrast, flat lighting, bright daylight, high-key lighting, excessive sharpening, deep shadows, (sweat, glistening skin, moist skin, wet skin, liquid, water drop, blue liquid:2.0), cropped head, cropped hair, cropped feet, head out of frame, out of frame, close-up, cowboy shot, eye level, extreme low angle, from below, picture frame, border, halo, speech bubble, steam, thought bubble, nsfw, explicit, sex, nude, topless, nipples, pussy, penis\nSteps: 28, Sampler: DPM++ 2M, Schedule type: Karras, CFG scale: 4.0, Seed: 4175348517, Size: 720x1280, Model hash: cfb64b8c27, Model: prefect-illustrious-xl-v3-sdxl, VAE hash: 63aeecb90f, VAE: sdxl_vae.safetensors, Denoising strength: 0.4, Clip skip: 2, ControlNet 0: \"Module: depth_midas, Model: diffusers_xl_depth_full [2f51180b], Weight: 0.35, Resize Mode: ResizeMode.RESIZE, Processor Res: 512, Threshold A: 64.0, Threshold B: 64.0, Guidance Start: 0.0, Guidance End: 0.25, Pixel Perfect: True, Control Mode: ControlMode.PROMPT, Hr Option: HiResFixOption.BOTH\", ADetailer model: face_yolov8s.pt, ADetailer prompt: \"(1girl, solo), norn_lr, (small round-oval face:1.1), (full rounded cheeks:1.05), small chin, (large slightly wide-set green eyes:1.15), thick upper eyelashes, light brown hair, low ponytail, neck-length side hair, long side locks, blunt bangs, (single ahoge:1.15), \", ADetailer negative prompt: \"black hair, dark brown hair, red hair, blue hair, purple hair, pink hair, white hair, long hair, high ponytail, side ponytail, twin tails, hair down, blue eyes, red eyes, hair bow, hair ribbon, headband, hat, cap, hood, bonnet, helmet, crown, maid headdress, frilled headpiece, (sweat, sweatdrop, sweat drop, water droplet on face, tears, watery eyes, wet face, glistening face:2.0)\", ADetailer confidence: 0.3, ADetailer dilate erode: 4, ADetailer mask blur: 4, ADetailer denoising strength: 0.4, ADetailer inpaint only masked: True, ADetailer inpaint padding: 32, ADetailer model 2nd: hand_yolov8n.pt, ADetailer prompt 2nd: \"perfect hands, detailed fingers, \", ADetailer negative prompt 2nd: \"bad hands, extra fingers, missing fingers, fused fingers, mutated hands\", ADetailer confidence 2nd: 0.3, ADetailer dilate erode 2nd: 4, ADetailer mask blur 2nd: 4, ADetailer denoising strength 2nd: 0.5, ADetailer inpaint only masked 2nd: True, ADetailer inpaint padding 2nd: 32, ADetailer version: 26.2.0, Hires CFG Scale: 1.0, Hires upscale: 2.0, Hires steps: 12, Hires upscaler: R-ESRGAN 4x+ Anime6B, Pad conds: True, Version: f1.0.0v2-v1.10.1RC-latest-2518-g739b2e1d9"
+                  },
+                  {
                       "id":  "patreon-8f5984dd54fb4dd5b026",
                       "platform":  "patreon",
                       "published_at":  "2026-12-30T06:00:00+09:00",
@@ -10,16 +20,6 @@
                       "membership_only":  true,
                       "destination_url":  "https://www.patreon.com/esunamura/posts/179738675",
                       "web_image_relative_path":  "images/homepage-feed-patreon-8f5984dd54fb4dd5b026.webp",
-                      "prompt_info":  "非公開"
-                  },
-                  {
-                      "id":  "x-955fd6342a901d371fd1",
-                      "platform":  "x",
-                      "published_at":  "2026-12-29T22:30:00+09:00",
-                      "age_rating":  "全年齢",
-                      "membership_only":  false,
-                      "destination_url":  "https://x.com/esuna_4649",
-                      "web_image_relative_path":  "images/homepage-feed-x-955fd6342a901d371fd1.webp",
                       "prompt_info":  "非公開"
                   },
                   {
